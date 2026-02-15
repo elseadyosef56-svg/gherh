@@ -1,0 +1,22 @@
+{
+    "name": "مسلم ليبيا | Muslim Libya",
+    "short_name": "مسلم ليبيا",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#0a1f14",
+    "theme_color": "#0a1f14",
+    "description": "تطبيق إسلامي شامل: قرآن، أذان، قبلة، وفتاوى ذكية.",
+    "icons": [
+        {
+            "src": "icon.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "icon.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        }
+    ]
+}
